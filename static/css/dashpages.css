@@ -1,0 +1,179 @@
+body {
+  /* background-color: red; */
+  #5957cd
+}
+
+.mt {
+  margin-top: 4rem;
+}
+tr {
+  text-align: center;
+}
+
+.dashpage-content {
+  padding: 4rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.4rem;
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.dashpage-heading {
+  font-size: 3rem;
+  margin: 3rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #7a7a7a;
+}
+
+.dashpage-subheading {
+  font-size: 2rem;
+}
+
+.btn {
+  width: 100%;
+  font-size: 1.6rem;
+  color: black;
+  display: block;
+  text-align: center;
+  background-color: rgb(200, 200, 22);
+  padding: .5rem;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 2rem;
+  font-family: inherit;
+}
+
+.btn-mail {
+
+}
+
+.profile-info {
+  margin: 2rem 0;
+}
+
+.profile-info li {
+  font-size: 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #7a7a7a;
+}
+
+/* Wihthdrawal Form */
+.input-group {
+  margin-bottom: 2rem;
+}
+
+.input-group label {
+  width: 100%;
+}
+
+.input-group input {
+  background-color: #202124;
+  color: white;
+  background: none;
+  border-radius: 5px;
+  display: block;
+  font-size: 1.6rem;
+  padding: .5rem;
+  border: 1px solid #313237;
+  width: 100%;
+}
+
+/* Verification Blah */
+.id-list li {
+  list-style: disc;
+  list-style-position: inside;
+  font-size: 1.5rem;
+}
+
+.referral-link {
+  display: flex;
+}
+
+.ref-input {
+  background-color: #202124;
+  color: white;
+  background: none;
+  border-radius: 5px;
+  display: block;
+  font-size: 1.6rem;
+  padding: .5rem;
+  border: 1px solid #313237;
+  width: 100%;
+}
+
+.ref-btn {
+  margin-top: 0;
+  width: 8rem;
+  border-radius: 0;
+}
+
+.plans-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-gap: 6rem;
+  margin-top: 4rem;
+}
+
+.investment-plan {
+  text-align: center;
+  background-color: #202124;
+  box-shadow: rgba(32, 29, 29, 0.35) 0px 5px 15px;
+  padding: 2rem 0;
+}
+
+.plan-name {
+  color: white;
+  font-size: 2rem;
+}
+
+.plan-amt {
+  font-size: 1.8rem;
+  color: #5957cd;
+}
+
+.cta-btn {
+  background-color: #5957cd;
+  color: white;
+  text-decoration: none;
+  padding: .8rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+  /* display: block; */
+}
+
+.wallet-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-gap: 6rem;
+  margin-top: 4rem;
+}
+
+.wallet-card {
+  background-color: #202124;
+  text-align: center;
+  padding:2rem;
+}
+
+.wallet-name {
+  color: white;
+  font-size: 1.6rem;
+  margin: 1rem 0;
+}
+
+.wallet-card input {
+  font-size: 1.4rem;
+  background-color: #202124;
+  color: #7a7a7a;
+  border: none;
+  padding: .5rem;
+  width: 80%;
+}
+
+.verified {
+  color: green;
+  font-size: 1.7rem;
+}

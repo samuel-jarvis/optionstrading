@@ -1,0 +1,33 @@
+{% extends 'dash/dash-base.html' %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/dashpages.css' %}">
+
+<div class="dashpage-content pagecontent-2">
+  <div class="dashpage-heading">
+    <h3>Verification</h3>
+  </div>
+
+  <div class="sub-content">
+    <!-- <p class="dashpage-subheading">Identity Verification</p> -->
+    <p class="dashpage-subheading">Why you should Complete your ID Verification</p>
+    <ul class="id-list">
+      <li>To enhance security measures</li>
+      <li>Compliance with regulations</li>
+      <li>Better Support and Higher trading limits</li>
+    </ul>
+
+    <p class="dashpage-subheading mt">Verification Steps</p>
+    <ul class="id-list">
+      <li>Accurately fill the verification Form</li>
+      <li>Wait for Review</li>
+      <li>Email Confirmation</li>
+    </ul>
+
+    <a class="btn btn-mail" href="">Start Verification</a>
+  </div>
+
+</div>
+
+{% endblock content %}

@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/pages.css' %}">
+
+<div class="small-hero center">
+  <div class="small-hero_content">
+    <h3>About Us</h3>
+    <p><a href="#">Home</a> / About Us</p>
+  </div>
+</div>
+
+<div class="about-section padding-x padding-y">
+  <div class="about-img">
+    <img src="{% static 'images/pages/about_img2.png' %}" alt="">
+  </div>
+
+  <div class="about-text">
+    <div class="section-details white">
+      <div class="section_heading">
+        About Crypto Option Trade
+      </div>
+      <hr class="section-hr" style=" margin: 2rem 0; background-color: white;"> 
+    </div>
+
+    <p class="about-main-details">
+      Crypto option trades is one of the leading investment platforms in crypto copy trading, as it was incorporated since 2018. And since then has been offering an array of regulated investment programs from real trading process with the aim of constantly making consistent profit for our investors regardless of the market capitalization of crypto currency. <br><br>
+    </p>
+
+    <a class="cta-btn" href="#">LET'S GET STARTED</a>
+  </div>
+</div>
+
+<div class="how-works padding-x padding-y center">
+  <div class="section-details white">
+    <div class="section_heading">
+      How It Works
+    </div>
+    <hr class="section-hr center" style="background-color: white;"> 
+    <p class="section_details">Get Instant Results by following these 3 simple stairs</p>
+  </div>
+
+  <div class="steps">
+    <div class="steps-card">
+      <h4 class="step-heading">Sign Up</h4>
+      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon1.png" alt="service_icon1"/>
+      <h4 class="step-details">Seamless</h4>
+      <p>Sign up via our registration link. Provide valid details in the form fields and hit the submit button.</p>
+    </div>
+              
+    <div class="steps-card">
+      <h4 class="step-heading">Fund Account</h4>
+      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon2.png" alt="service_icon1"/>
+      <h4 class="step-details">Automatic</h4>
+      <p>After verification of your details, add funds to your account. This  makes you ready to invest.</p>
+    </div>
+              
+    <div class="steps-card">
+      <h4 class="step-heading">Start Earning</h4>
+      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon3.png" alt="service_icon1"/>
+      <h4 class="step-details">Quick and easy</h4>
+      <p>Invest in any suitable plan on our platform and your money starts growing. Earn more via referrals.</p>
+    </div>
+  </div>
+</div>
+
+<section class="features center padding-x padding-y">
+  <div class="section-details white">
+    <div class="section_heading">
+      Our Features
+    </div>
+    <hr class="section-hr center" style="background-color: white;"> 
+    <p class="section_details">Great features for investors to join us. We operate a unique system.</p>
+  </div>
+
+  <div class="feature-cards">
+
+    <div class="feature-card">
+      <h4 class="f-card-heading">Guaranteed Investment</h4>
+      <div class="f-card-icon">
+        <i class="fa-regular fa-money-bill-1"></i>
+      </div>
+      <p class="f-card-details">Your investment begins to grow immediately you have invested. Profits begin to accrue to your investment as the clock ticks.</p>
+    </div>
+
+    <div class="feature-card">
+      <h4 class="f-card-heading">Fund Account</h4>
+      <div class="f-card-icon">
+        <i class="fa-solid fa-bitcoin-sign"></i>
+      </div>
+      <p class="f-card-details">After verification of your details, add funds to your account. This  makes you ready to invest.</p>
+    </div>
+
+    <div class="feature-card">
+      <h4 class="f-card-heading">Start Earning</h4>
+      <div class="f-card-icon">
+        <i class="fa fa-exchange"></i>
+      </div>
+      <p class="f-card-details">Invest in any suitable plan on our platform and your money starts growing. Earn more via referrals.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<div class="space"></div>
+
+{% endblock content %}

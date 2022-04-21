@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/pages.css' %}">
+
+<div class="small-hero center">
+  <div class="small-hero_content">
+    <h3>REACH OUT TO US</h3>
+    <p><a href="{% url 'home' %}">Home</a> / REACH OUT TO US</p>
+  </div>
+</div>
+
+<section class="top-investors padding-x padding-y">
+  <div class="section-details white center">
+    <div class="section_heading">
+      Get In Touch
+    </div>
+    <hr class="section-hr center" style="background-color: white;"> 
+  </div>
+
+  <div class="contact-group">
+    <div class="contact-details">
+      <h4 class="contact-details_heading">
+        Contact With Us
+      </h4>
+      <div class="contact-details-list">
+
+        <div class="detail-list">
+          <div class="detail-list_icon">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+          <div class="detail-list_text">
+            <div class="detail-list-heading">Address</div>
+            
+            <div class="list_details-info">Address Not Available</div>
+          </div>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-list_icon">
+            <i class="bi bi-telephone-fill"></i>
+          </div>
+          <div class="detail-list_text">
+            <div class="detail-list-heading">Phone</div>
+            
+            <div class="list_details-info">Address Not Available</div>
+          </div>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-list_icon">
+            <i class="bi bi-envelope-fill"></i>
+          </div>
+          <div class="detail-list_text">
+            <div class="detail-list-heading">Email</div>
+            
+            <div class="list_details-info">Address Not Available</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <form action="" method="post">
+        {% csrf_token %}
+        
+        <input type="text" name="name" class="contact-input" placeholder="Enter Name" required>
+        <input type="text" name="email" class="contact-input" placeholder="Enter Email" required>
+        <input type="text" name="subject" class="contact-input" placeholder="Enter Subject" required>
+        <input type="text" name="message" class="contact-input" placeholder="Message" required>
+
+        <input type="submit" class="cta-btn" value="Submit">
+      </form>
+    </div>
+  </div>
+
+</section>
+
+<div class="space"></div>
+
+{% endblock content %}

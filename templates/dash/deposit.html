@@ -1,0 +1,117 @@
+{% extends 'dash/dash-base.html' %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/dashpages.css' %}">
+
+<div class="dashpage-content pagecontent-2">
+  <div class="dashpage-heading">
+    <h3>Deposit</h3>
+  </div>
+
+  <p class="dashpage-subheading mt">Select Plan</p>
+  <div class="plans-group">
+    <div class="investment-plan">
+      <div class="plan-head">
+        <div class="plan-name">
+          Starter
+        </div>
+        <div class="plan-amount-days">
+          <p class="plan-amt">$2000 - 5000</p>
+          <p class="plan-days">7 Days</p>
+        </div>
+      </div>
+      <ul class="plan-details-list">
+        <li>50 % ROI</li>
+      </ul>
+      <a class="cta-btn" href="{% url 'funding' %}">Select Plan</a>
+    </div>
+
+    <div class="investment-plan">
+      <div class="plan-head">
+        <div class="plan-name">
+          Standard
+        </div>
+        <div class="plan-amount-days">
+          <p class="plan-amt">$50000 - $10000</p>
+          <p class="plan-days">7 Days</p>
+        </div>
+      </div>
+      <ul class="plan-details-list">
+        <li>80 % ROI</li>
+      </ul>
+      <a class="cta-btn" href="{% url 'funding' %}">Select Plan</a>
+    </div>
+
+    <div class="investment-plan">
+      <div class="plan-head">
+        <div class="plan-name">
+          Executive
+        </div>
+        <div class="plan-amount-days">
+          <p class="plan-amt">$11000 -15000</p>
+          <p class="plan-days">7 Days</p>
+        </div>
+      </div>
+      <ul class="plan-details-list">
+        <li>120 % ROI</li>
+      </ul>
+      <a class="cta-btn" href="{% url 'funding' %}">Select Plan</a>
+    </div>
+  
+    <div class="investment-plan">
+      <div class="plan-head">
+        <div class="plan-name">
+          Premium
+        </div>
+        <div class="plan-amount-days">
+          <p class="plan-amt">$15000  - 20000</p>
+          <p class="plan-days">7 Days</p>
+        </div>
+      </div>
+      <ul class="plan-details-list">
+        <li>150 % ROI</li>
+      </ul>
+      <a class="cta-btn" href="{% url 'funding' %}">Select Plan</a>
+    </div>
+
+    <div class="investment-plan">
+      <div class="plan-head">
+        <div class="plan-name">
+          Gold
+        </div>
+        <div class="plan-amount-days">
+          <p class="plan-amt">$20000 - $30000</p>
+          <p class="plan-days">7 Days</p>
+        </div>
+      </div>
+      <ul class="plan-details-list">
+        <li>220 % ROI</li>
+      </ul>
+      <a class="cta-btn" href="{% url 'funding' %}">Select Plan</a>
+    </div>
+
+    <div class="investment-plan">
+      <div class="plan-head">
+        <div class="plan-name">
+          Diamond
+        </div>
+        <div class="plan-amount-days">
+          <p class="plan-amt">$30000 - $50000</p>
+          <p class="plan-days">7 Days</p>
+        </div>
+      </div>
+      <ul class="plan-details-list">
+        <li>350 % ROI</li>
+      </ul>
+      <a class="cta-btn" href="{% url 'funding' %}">Select Plan</a>
+    </div>
+  </div>
+
+  <div class="wallet-address">
+    
+  </div>
+</div>
+
+
+{% endblock content %}

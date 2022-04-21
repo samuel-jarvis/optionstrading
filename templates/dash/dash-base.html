@@ -1,0 +1,160 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="{% static 'font/all.css' %}">
+  <link rel="stylesheet" href="{% static 'font/themify-icons.css' %}">
+  <link rel="stylesheet" href="http://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+
+  <title>Dashboard | Crypto Option Trades</title>
+</head>
+<body>
+  <div class="content">
+    <div class="dash-navigation">
+      <ul class="nav-lists">
+        <div class="dash-logo"><a href="">
+          <img src="{% static 'images/pages/logo.png' %}" alt="Crypto Options">
+        </a>
+        </div>
+        <li>
+          <a href="{% url 'dashboard' %}">
+            <i class="fa-solid fa-gauge-high"></i>
+            <p class="page-name">Dashboard</p>
+          </a>
+        </li>
+        <li>
+          <a href="{% url 'deposit' %}">
+            <i class="fa-solid fa-box-archive"></i>
+            <p class="page-name">Deposit</p>
+          </a>
+        </li>
+        <li>
+          <a href="{% url 'withdraw' %}">
+            <i class="fa-solid fa-wallet"></i>
+            <p class="page-name">Withdraw</p>
+        </li>
+        <li>
+          <a href="{% url 'transaction' %}">
+            <i class="fa-solid fa-wallet"></i>
+            <p class="page-name">Transaction History</p>
+        </li>
+        <li>
+          <a href="{% url 'profile' %}">
+            <i class="fa-regular fa-user"></i>
+            <p class="page-name">Profile</p>
+          </a>
+        </li>
+        <li>
+          <a href="{% url 'support' %}">
+            <i class="fa-solid fa-headset"></i>
+            <p class="page-name">Support</p>
+          </a>
+        </li>
+        <li>
+          <a href="{% url 'signout' %}">
+            <i class="fa-solid fa-power-off"></i>
+            <p class="page-name">Sign Out</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+    
+    <div class="dash-activities">
+      <div class="balance-group">
+        <div class="top-balance">
+          <p class="balance-name">Bitcoin Balance</p>
+          <p class="balance-amount">${{user.balance.bitcoin|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">Ethereum Balance</p>
+          <p class="balance-amount">${{user.balance.ethereum|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">Litecoin Balance</p>
+          <p class="balance-amount">${{user.balance.litecoin|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">USDT Balance</p>
+          <p class="balance-amount">${{user.balance.usdt|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">XRP Balance</p>
+          <p class="balance-amount">${{user.balance.xrp|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">DOGE Balance</p>
+          <p class="balance-amount">${{user.balance.doge|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">BNB Balance</p>
+          <p class="balance-amount">${{user.balance.bnb|default:"0.00"}}</p>
+        </div>
+
+        <div class="top-balance">
+          <p class="balance-name">Total Balance</p>
+          <p class="balance-amount">${{user.balance.total|default:"0.00"}}</p>
+        </div>
+
+        <div class="link-profile">
+          <div class="profile-username">{{user.first_name}}</div>
+          <div class="profile-image">
+            <img src="{% static 'images/pages/user.png' %}" alt="">
+          </div>
+          <i class="fa-solid fa-caret-down"></i>
+
+          <div class="profile-drop">
+            <div class="drop-img">
+              <img src="{% static 'images/pages/user.png' %}" alt=""> 
+              <p class="drop-username">{{user.first_name}}</p>
+            </div>
+            <ul class="drop-links">
+              <li>
+                <a href="{% url 'profile' %}">Profile</a>
+              </li>
+              <li>
+                <a href="{% url 'support' %}">Support</a>
+              </li>
+              <li>
+                <a class="last" href="{% url 'signout' %}">Sign Out!</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="dash-main-content">
+        {% block content %}
+  
+        {% endblock %}
+
+        <div class="footer">
+          © 2022 CRYPTO OPTION TRADE
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+<script>
+  const profile = document.querySelector('.link-profile')
+  const drop = document.querySelector('.profile-drop')
+  const content = document.querySelector('.dash-main-content')
+
+  profile.addEventListener('click', function() {
+    drop.classList.toggle('block')
+  })
+
+</script>
+</html>

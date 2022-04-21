@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'css/userform.css' %}">
+  <title>Document</title>
+</head>
+<body>
+  <div class="container">
+    <div class="nav__logo">
+      <img src="https://www.pinclipart.com/picdir/big/18-189649_hair-png-text-overlay-futuristic-technology-picsart-neon.png" alt="Crypto Options">
+    </div>
+
+    <h3 class="form-heading">
+      Sign In to Account
+    </h3>
+
+    <form action="" method="POST" class="userform">
+      {% csrf_token %}
+      {% include '_alert.html' %}
+
+      <div class="form-group email-input">
+        <input type="email" placeholder="Email" name="email" required>
+      </div>
+
+      <div class="form-group pword-input">
+        <input type="password" placeholder="password" name="password" required>
+      </div>
+
+      <div class="form-btn-group">
+        <a href="{% url 'home' %}"><- Back to Home</a>
+        <p class="next-btn">Next</p>
+        <input class="reg-btn" type="submit"  value="Sign in">
+      </div>
+
+      <a href="{% url 'signup' %}" class="center linkk">Sign Up</a>
+    </form>
+  </div>
+
+  <script>
+    const nextBtn = document.querySelector('.next-btn')
+    const emailInput = document.querySelector('.email-input')
+    const pwordInput = document.querySelector('.pword-input')
+    const regBtn = document.querySelector('.reg-btn')
+
+    console.log(pwordInput)
+    
+    nextBtn.addEventListener('click', function(){
+      emailInput.style.display = "none"
+      pwordInput.style.display = "block"
+      this.style.display = "none"
+      regBtn.style.display = "block"
+    })
+    
+  </script>
+</body>
+</html>
+

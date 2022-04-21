@@ -1,0 +1,32 @@
+{% extends 'dash/dash-base.html' %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/dashpages.css' %}">
+
+<div class="dashpage-content pagecontent-2">
+  <div class="dashpage-heading">
+    <h3>Transaction History</h3>
+  </div>
+
+  <table style="width:100%">
+    <tr>
+      <th>S/N</th>
+      <th>AMOUNT</th>
+      <th>DATE</th>
+      <th>CURRENCY</th>
+      <th>STATUS</th>
+    </tr>
+    {% for invest in invests %}
+      <tr>
+        <td>{{invest.sn}}</td>
+        <td>{{invest.amount}}</td>
+        <td>{{invest.deposit_date}}</td>
+        <td>{{invest.currency}}</td>
+        <td>{{invest.status}}</td>
+      </tr>
+    {% endfor %}
+  </table>
+</div>
+
+{% endblock content %}

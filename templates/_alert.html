@@ -1,0 +1,25 @@
+<style>
+    li {
+        font-size: 16px;
+        list-style: none;
+        text-align: center;
+        margin: 1rem 0;
+        margin-bottom: 2rem;
+    }
+
+    .alert-success{
+        color: green;
+    }
+
+    .alert-danger{
+        color: rgb(233, 40, 40);
+    }
+</style>
+
+{% if messages %}
+<ul class="messages">
+    {% for message in messages %}
+    <li {% if message.tags %} class="{{ message.tags }}"{% endif %}>{{ message }}</li>
+    {% endfor %}
+</ul>
+{% endif %}

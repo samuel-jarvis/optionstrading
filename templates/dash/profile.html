@@ -1,0 +1,101 @@
+{% extends 'dash/dash-base.html' %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/dashpages.css' %}">
+
+<div class="dashpage-content pagecontent-2">
+  <div class="dashpage-heading">
+    <h3>Profile Information</h3>
+  </div>
+
+  <div class="sub-content">
+    <p class="dashpage-subheading">{{user.first_name}}</p>
+
+    {% if verified %}
+      <p class="verified">Account Verified</p>
+    {% else %}
+
+    <div class="verify-prompt">
+      <p>Account Not Verified</p>
+      <a class="btn" href="{%url 'verification' %}">Verify Account</a>
+    </div>
+    {% endif %}
+
+
+    <p class="dashpage-subheading mt">Referral Link</p>
+    <div class="referral-link">
+      <input class="ref-input" type="text" value="www.referralink.com/{{user.email}}">
+      <div class="btn ref-btn">Copy</div>
+    </div>
+
+    <ul class="profile-info mt">
+      <p class="dashpage-subheading mt">Account Details</p>
+
+      <li>
+        <p class="info-type">Name</p>
+        <p class="info-details">{{user.first_name}}</p>
+      </li>
+      <li>
+        <p class="info-type">No. Referral</p>
+        <p class="info-details">{{user.balance.referral|default:"0.00"}} </p>
+      </li>
+      <li>
+        <p class="info-type">Bitcoin Balance</p>
+        <p class="info-details">${{user.balance.bitcoin|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">Etherum Balnce</p>
+        <p class="info-details">${{user.balance.ethereum|default:"0.00"}} </p>
+      </li>
+      <li>
+        <p class="info-type">Litecoin Balance</p>
+        <p class="info-details">${{user.balance.litecoin|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">USDT</p>
+        <p class="info-details">${{user.balance.usdt|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">XRP Balance</p>
+        <p class="info-details">${{user.balance.xrp|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">DOGE Balance</p>
+        <p class="info-details">${{user.balance.doge|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">BNB Balance</p>
+        <p class="info-details">${{user.balance.bnb|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">Joined On</p>
+        <p class="info-details"${{user.date_joined}}</p>
+      </li>
+      <!-- <li>
+        <p class="info-type">Last Login</p>
+        <p class="info-details"> 18/2002</p>
+      </li> -->
+    </ul>
+
+  </div>
+
+</div>
+
+<script>
+  const copyBtn = document.querySelector('.ref-btn');
+  copyBtn.addEventListener('click', copyAddress);
+
+  function copyAddress() {
+    var copyText = document.querySelector(".ref-input");
+
+    copyText.select();
+    copyText.setSelectionRange(0, 99999); 
+
+    document.execCommand("copy");
+    alert("Copied the text: " + copyText.value);
+  }
+</script>
+
+
+{% endblock content %}

@@ -1,0 +1,95 @@
+{% extends 'dash/dash-base.html' %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/dashpages.css' %}">
+
+<div class="dashpage-content pagecontent-2">
+  <div class="dashpage-heading">
+    <h3>Account Funding</h3>
+  </div>
+
+  <div class="dashpage-subheading">
+    Fund you account by sending your desired investment amount to the currency address below.<br>
+    Note:
+  </div>
+
+  <div class="wallet-group">
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/1.png" alt="">
+      </div>
+      <div class="wallet-name">Bitcoin</div>
+      <input type="text" class="wallet-add" value="3NhSh7HgSsgnYEQ7ezGWCmLvfXuu51FNNd" readonly>
+    </div>
+
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png" alt="">
+      </div>
+      <div class="wallet-name">Ethereum</div>
+      <input type="text" class="wallet-add" value="0x395ea8b9567570a55bbc03f44427a5ffa01b129d" readonly>
+    </div>
+
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/2.png" alt="">
+      </div>
+      <div class="wallet-name">Litecoin</div>
+      <input type="text" class="wallet-add" value="LeD7kVd3u5kJkbJkPqQQYYYyiewFoAhs26" readonly>
+    </div>
+
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/825.png" alt="">
+      </div>
+      <div class="wallet-name">USDT</div>
+      <input type="text" class="wallet-add" value="TVuSSLqmx2FAidVSZ8gcgWyADxwmsWifC5" readonly>
+    </div>
+
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/52.png" alt="">
+      </div>
+      <div class="wallet-name">XRP</div>
+      <input type="text" class="wallet-add" value="rHxsZo42NrTq1hC9dcnS8KAuvc8LrNdbpn" readonly>
+    </div>
+
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/74.png" alt="">
+      </div>
+      <div class="wallet-name">DOGE</div>
+      <input type="text" class="wallet-add" value="DHE2FtuD94SYgZRGu3Avopo5q4sRb3omiM" readonly>
+    </div>
+
+    <div class="wallet-card">
+      <div class="wallet-icon">
+        <img src="https://s2.coinmarketcap.com/static/img/coins/64x64/1839.png" alt="">
+      </div>
+      <div class="wallet-name">BNB</div>
+      <input type="text" class="wallet-add" value="bnb1xk05h8xzy4f4t2scg232gkj99m3u24q70cudkv" readonly>
+    </div>
+  </div>
+
+  <script>
+    const inputs = document.querySelectorAll('.wallet-add')
+
+    inputs.forEach(function(input){
+      input.addEventListener('click', function(){
+
+      let copyText = this;
+      copyText.select();
+      
+      copyText.setSelectionRange(0, 99999); 
+
+      document.execCommand("copy");
+      alert("Copied Address: " + copyText.value);
+        
+      })
+    })
+  </script>
+  
+</div>
+
+{% endblock content %}

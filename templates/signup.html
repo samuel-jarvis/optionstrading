@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'css/userform.css' %}">
+  <title>Document</title>
+</head>
+<body>
+  <div class="container">
+    <div class="nav__logo">
+      <img src="https://www.pinclipart.com/picdir/big/18-189649_hair-png-text-overlay-futuristic-technology-picsart-neon.png" alt="Crypto Options">
+    </div>
+
+    <h3 class="form-heading">
+      Create Account
+    </h3>
+
+    <form action="" method="POST" class="userform">
+      {% csrf_token %}
+      
+      {% include '_alert.html' %}
+
+      <div class="form-group">
+        <input type="text" placeholder="First Name" name="first_name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" placeholder="Last Name" name="last_name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" placeholder="Email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" placeholder="country" name="country" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" placeholder="Phone" name="phone" required>
+      </div>
+
+      <div class="form-group">
+        <input type="password" placeholder="Password" name="password" required>
+      </div>
+
+      <div class="form-group">
+        <input type="password" placeholder="Repeat Password" name = "password2" required>
+      </div>
+
+      <div class="form-btn-group">
+        <a href="{% url 'home' %}"><- Back to Home</a>
+        <input type="submit"  value="Register">
+      </div>
+
+      <a href="{% url 'signin' %}" class="center linkk">Sign in</a>
+    </form>
+  </div>
+</body>
+</html>
+

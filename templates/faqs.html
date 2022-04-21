@@ -1,0 +1,101 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/pages.css' %}">
+
+<div class="small-hero center">
+  <div class="small-hero_content">
+    <h3>FAQ</h3>
+    <p><a href="#">Home</a> / FAQ</p>
+  </div>
+</div>
+
+<div class="section-details purple center">
+  <div class="section_heading">
+    Frequently Asked Questions
+  </div>
+  <hr class="section-hr purple" style="background-color: #5957cd; border-color: #5957cd;"> 
+</div>
+
+<div class="question-group">
+  <div class="question-container">
+    <div class="question">
+      How long does withdrawal take?
+    </div>
+    <div class="answer">
+      Withdrawals are paid in a space of 0 - 24 hours, considering the functioning of the blockchain network when there are many transactions to be added to a block.
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      Is DEPOSIT Automatic?
+    </div>
+    <div class="answer">
+      All deposits are automatically credited to your balance, as you send BTC to the unique wallet address generated during funding request. 
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      Can I invest in multiple plans?
+    </div>
+    <div class="answer">
+      Yes, you can invest in multiple plans. All investments run concurrently.
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      What does Trading Solution Company trade?
+    </div>
+    <div class="answer">
+      Trading Solution Company earns on cryptocurrency mining as well as on cloud mining and trading of cryptocurrencies.
+
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      Is the company legally registered?
+    </div>
+    <div class="answer">
+      Trading Solution Company is a subsidiary of FINANCIAL SERVICES BUREAU LIMITED incorporated in United Kingdom.
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      Is there a registration fee?
+    </div>
+    <div class="answer">
+      Registration on Trading Solution Company is free.
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      When can I withdraw money
+    </div>
+    <div class="answer">
+      You can make a request at anytime, including weekends.
+    </div>
+  </div>
+
+  <div class="question-container">
+    <div class="question">
+      What is withdrawal limit?
+    </div>
+    <div class="answer">
+      There is no limit for withdrawals.
+    </div>
+  </div>
+</div>
+
+<script src="{% static 'js/faq.js' %}"></script>
+
+<!-- <div class="space"></div> -->
+
+{% endblock content %}
