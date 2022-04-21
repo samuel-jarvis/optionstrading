@@ -61,7 +61,7 @@ def signup(request):
     if password == password2:
       if get_user_model().objects.filter(username=username).exists():
           messages.error(request, 'It seems you are already registered signin')
-          return redirect('signup')
+          return redirect('signin')
       else:
         user = get_user_model().objects.create_user(username=username, password=password, phone=phone, country=country, first_name=first_name, last_name=last_name)
         user.save()
