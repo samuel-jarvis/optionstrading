@@ -4,6 +4,10 @@ from django.contrib.auth.models import User
 from django.contrib.auth.decorators import login_required
 from django.conf import settings
 from django.contrib.auth import get_user_model, login, logout, authenticate
+from django.core.mail import EmailMessage, send_mail
+
+from django.template.loader import render_to_string
+
 
 from .models import Contact, Withdrawals, Transaction
 user = get_user_model()
