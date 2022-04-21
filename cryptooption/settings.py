@@ -3,9 +3,7 @@ from django.contrib.messages import constants as messages
 import dj_database_url
 from decouple import config
 
-import django_heroku
-django_heroku.settings(locals())
-
+import os
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -138,8 +136,12 @@ USE_TZ = True
 STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 
+# STATICFILES_DIRS = [
+#     BASE_DIR / 'static'
+# ]
+
 STATICFILES_DIRS = [
-    BASE_DIR / 'static'
+    os.path.join(BASE_DIR, 'static')
 ]
 
 # Default primary key field type
@@ -161,3 +163,6 @@ EMAIL_HOST_USER = 'support@cryptooptiontrade.com'
 EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD')
 EMAIL_PORT = 465
 
+
+import django_heroku
+django_heroku.settings(locals())
