@@ -9,7 +9,7 @@ from django.core.mail import EmailMessage, send_mail
 from django.template.loader import render_to_string
 
 
-from .models import Contact, Withdrawals, Transaction
+from .models import Contact, Withdrawals, Transaction, Balance
 user = get_user_model()
 
 # Create your views here.
@@ -124,11 +124,14 @@ def funding(request):
   return render(request, 'dash/payment.html')
 
 def profile(request):
-  verified = request.user.balance.verified
-  return render(request, 'dash/profile.html', {'verified': verified} )
+  if hasattr(request.user, "balance"):
+    verified = request.user.balance.verified
+    return render(request, 'dash/profile.html', {'verified': verified} )
+    
+  return render(request, 'dash/profile.html')
 
 def support(request):
-  return render(request, 'dash/support.html')
+  return render(request, 'support.html')
 
 def verification(request):
   return render(request, 'dash/verification.html')
@@ -145,7 +148,7 @@ def withdraw(request):
       return redirect('withdraw')
 
     if request.user.balance.verified == False:
-      messages.error(request, 'Your account is currently restricted.')
+      messages.error(request, 'Your account is not Verified. Please Verify Account in Profile')
       return redirect('withdraw')
   
     info = Withdrawals(username=username, amount=amount, tag=tag, address=address)
