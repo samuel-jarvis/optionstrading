@@ -234,7 +234,7 @@ body {
     width: 100%;
     top: 8rem;
     left: 0;
-    background-color: #262d4e;
+    background-color: var(--card);
     text-align: center;
     height: 0;
     overflow: hidden;
@@ -242,7 +242,8 @@ body {
   }
 
   .showStuff {
-    height: 32rem;
+    height: 34rem;
+    padding: 1rem 0;
   }
 
   .links_list {
