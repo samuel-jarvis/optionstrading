@@ -23,3 +23,4 @@ urlpatterns = [
   path('account/funding/', views.funding, name='funding'),
   path('account/processing/', views.processing, name='processing'),
 ]
+

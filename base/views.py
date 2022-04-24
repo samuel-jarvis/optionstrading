@@ -175,3 +175,6 @@ def transaction(request):
   'invests': invests
   }
   return render(request, 'dash/transaction.html', context)
+
+def error_404(request, exception):
+  return render(request, 'signup.html')
