@@ -123,6 +123,7 @@ def deposit(request):
 def funding(request):
   return render(request, 'dash/payment.html')
 
+@login_required(login_url='signin')
 def profile(request):
   if hasattr(request.user, "balance"):
     verified = request.user.balance.verified
@@ -130,9 +131,11 @@ def profile(request):
     
   return render(request, 'dash/profile.html')
 
-def support(request):
-  return render(request, 'support.html')
 
+def support2(request):
+  return render(request, 'dash/support.html')
+
+@login_required(login_url='signin')
 def verification(request):
   return render(request, 'dash/verification.html')
 
@@ -161,6 +164,9 @@ def withdraw(request):
 
 def verification(request):
   return render(request, 'dash/verification.html')
+
+def processing(request):
+  return render(request, 'dash/processing.html')
 
 def transaction(request):
   invest1 = Transaction.objects.filter(user=request.user)

@@ -466,7 +466,7 @@ body {
 }
 
 .plan-details-list li {
-  padding: 1.5rem 0;
+  padding: 1rem 0;
 }
 
 @media only screen and (max-width: 1000px){
@@ -475,7 +475,7 @@ body {
   }
 
   .investment-plan {
-    margin-bottom: 2rem;
+    margin-bottom: 4rem;
   }
 }
 
@@ -934,6 +934,28 @@ ht
   color: white;
   padding-bottom: 2rem;
 }
+
+body {
+  position: relative;
+}
+
+.whatsapp {
+  position: fixed;
+  top: 90vh;
+  left: 4rem;
+  z-index: 900000;
+  background-color: rgb(77, 194, 71) !important;
+  padding: 1.3rem;
+  border-radius: 50%;
+  width: 6rem;
+  height: 6rem;
+}
+
+.whatsapp .bi {
+  font-size: 3rem;
+  color: white;
+}
+
 
 @media only screen and (max-width: 1000px){
   .footer-group {

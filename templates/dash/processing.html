@@ -1,0 +1,26 @@
+{% extends 'dash/dash-base.html' %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/dashpages.css' %}">
+
+<div class="dashpage-content pagecontent-2">
+  <div class="dashpage-heading">
+    <h3>Processing Verification</h3>
+  </div>
+
+  <div class="sub-content">
+    <div class="processing-card">
+      <div class="process-icon">
+        <i class="bi bi-check-lg"></i>
+      </div>
+
+      <div class="process-info">
+        Verification in process You'll get an Email after Verification is complete.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+{% endblock content %}

@@ -16,9 +16,10 @@ urlpatterns = [
   path('dashboard/', views.dashboard, name='dashboard'),
   path('account/deposit/', views.deposit, name='deposit'),
   path('account/profile/', views.profile, name='profile'),
-  path('account/support/', views.support, name='support'),
+  path('account/support/', views.support2, name='support2'),
   path('account/withdraw/', views.withdraw, name='withdraw'),
   path('account/transaction/', views.transaction, name='transaction'),
   path('account/verification/', views.verification, name='verification'),
   path('account/funding/', views.funding, name='funding'),
+  path('account/processing/', views.processing, name='processing'),
 ]
