@@ -38,7 +38,7 @@
       </li>
       <li>
         <p class="info-type">No. Referral</p>
-        <p class="info-details">{{user.balance.referral|default:"0.00"}} </p>
+        <p class="info-details">{{user.balance.referral|default:"0"}} </p>
       </li>
       <li>
         <p class="info-type">Bitcoin Balance</p>
@@ -67,6 +67,10 @@
       <li>
         <p class="info-type">BNB Balance</p>
         <p class="info-details">${{user.balance.bnb|default:"0.00"}}</p>
+      </li>
+      <li>
+        <p class="info-type">Total Balance</p>
+        <p class="info-details">{{user.balance.total|default:"0.00"}}</p>
       </li>
       <li>
         <p class="info-type">Joined On</p>

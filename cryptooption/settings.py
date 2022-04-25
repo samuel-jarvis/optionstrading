@@ -86,6 +86,7 @@ DATABASES = {
 }
 
 # Adding Abstract User
+
 AUTH_USER_MODEL = 'base.CustomUser'
 
 MESSAGE_TAGS = {
