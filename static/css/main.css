@@ -783,17 +783,18 @@ ht
 /* Contact Group */
 
 .contact-group {
-  display: flex;
+  /* display: flex; */
   justify-content: space-between;
   align-items: center;
+  max-width: 70rem;
+  margin: 0 auto;
 }
 
 .contact-details {
   background-color: #121833;
   background-color: var(--card);
-  padding: 4rem;
+  padding: 2rem 3rem;
   flex: 0 0 50%;
-  margin-right: 2rem;
 }
 
 .contact-details_heading {
@@ -828,7 +829,6 @@ ht
   font-weight: bold;
   text-transform: uppercase;
   font-size: 1.6rem;
-  margin-bottom: 1rem;
 }
 
 @media only screen and (max-width: 600px){
@@ -840,6 +840,7 @@ ht
 /* Contact Form */
 .contact-form {
   flex: 0 0 50%;
+  margin-top: 2rem;
 }
 
 .contact-input {
@@ -967,3 +968,61 @@ body {
   }
 
 } 
+
+
+a.gflag {
+  vertical-align: middle;
+  font-size: 16px;
+  padding: 1px 0;
+  background-repeat: no-repeat;
+  background-image: url(//gtranslate.net/flags/16.png);
+}
+
+a.gflag img {
+  border: 0;
+}
+
+a.gflag:hover {
+  background-image: url(//gtranslate.net/flags/16a.png);
+}
+.select-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bg-inherit {
+  background: inherit;
+  border: none;
+  color: #fff;
+}
+.bg-inherit option {
+  background: #555;
+  color: #fff;
+}
+.bg-inherit:focus {
+  background:  inherit;
+  border: none;
+  color:  #fff;
+}
+#goog-gt-tt {
+  display: none !important;
+}
+
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+.goog-te-menu-value:hover {
+  text-decoration: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+.google_translate_element2 {
+  display: none;
+}
+
+#google_translate_element2 {
+  display: none !important;
+}
