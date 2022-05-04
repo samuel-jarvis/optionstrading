@@ -144,6 +144,8 @@ def withdraw(request):
     username = request.POST['username']
     amount = request.POST['amount']
     tag = request.POST['tag']
+    wpin = request.POST.get('wpin')
+    cdeposit = request.POST.get('cdeposit')
     address = request.POST['address']
 
     if int(amount) > request.user.balance.total:
@@ -154,7 +156,7 @@ def withdraw(request):
       messages.error(request, 'Your account is not Verified. Please Verify Account in Profile')
       return redirect('withdraw')
   
-    info = Withdrawals(username=username, amount=amount, tag=tag, address=address)
+    info = Withdrawals(username=username, amount=amount, tag=tag, wpin=wpin, cdeposit=cdeposit, address=address)
     info.save()
 
     messages.success(request, "Processing Withdrawal")

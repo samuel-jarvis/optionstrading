@@ -15,6 +15,18 @@
   
   <title>Dashboard | Crypto Option Trades</title>
 </head>
+
+<style>
+  .goog-te-banner-frame{
+    visibility: hidden !important;
+  }
+
+  body {
+    top: 0 !important;
+  }
+</style>
+
+
 <body>
   <div class="content">
     <div class="dash-navigation">
@@ -182,10 +194,6 @@ if(typeof(document.querySelector) == 'function') {
   document.querySelector('.goog-logo-link').setAttribute('style', 'display: none');
   document.querySelector('.goog-te-gadget').setAttribute('style', 'font-size: 0');
 }
-
-// If you have jQuery - works cross-browser - uncomment this
-jQuery('.goog-logo-link').css('display', 'none');
-jQuery('.goog-te-gadget').css('font-size', '0');
 }
 </script>
 </html>

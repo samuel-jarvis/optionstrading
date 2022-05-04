@@ -32,16 +32,59 @@
       <label for="amount">Wallet Address</label>
       <input type="text" name="address" required>
     </div>
+    
+    <div class="input-group">
+      <label for="amount">Select Cryptocurrecncy</label>
+
+      <select name="crypto" id="crypto" required>
+        <option value="bitcoin">Bitcoin</option>
+        <option value="ethereum">Ethereum</option>
+        <option value="litecoin">Litecoin</option>
+        <option value="usdt">USDT</option>
+        <option value="xrp">XRP</option>
+        <option value="doge">DOGE</option>
+        <option value="bnb">BNB</option>
+      </select>
+    </div>
 
     <div class="input-group">
       <label for="amount">Destination Tag (for XRP wallets only)</label>
       <input type="text" name="tag">
     </div>
 
+    <div class="input-group">
+      <select name="requirements" id="" class="requirement">
+        <option value="none">None</option>
+        <option value="wpin">Withdrawal Pin</option>
+        <option value="cdeposit">Commission Deposit</option>
+      </select>
+    </div>
+    
+    <div class="input-group hide-input">
+    </div>
+
     <input class="btn" type="submit" value="Submit Request">
   </form>
-
 </div>
+
+<script>
+  var requirement = document.querySelector('.requirement');
+  var pinInput = document.querySelector('.hide-input');
+
+  requirement.addEventListener('change', function(){
+    if(this.value == 'wpin') {
+      pinInput.innerHTML = `
+      <input type="number" name="wpin" placeholder="Enter Withdrawal Pin" required>
+      `
+    } else if (this.value == 'cdeposit') {
+      pinInput.innerHTML = `
+      <input type="number" name="cdeposit" placeholder="Enter Commission Deposit  ($)" required>
+      `
+    } else {
+      pinInput.innerHTML = " "
+    }
+  })
+</script>
 
 
 {% endblock content %}

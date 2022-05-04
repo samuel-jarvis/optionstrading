@@ -30,7 +30,9 @@ class Withdrawals(models.Model):
   amount = models.CharField(max_length=100, blank=True)
   address = models.CharField(max_length=400, blank=True)
   username = models.CharField(max_length=100, blank=True)
-  tag = models.CharField(max_length=100, blank=True, null=True)
+  tag = models.CharField(max_length=100, blank=True, null=True, default="none")
+  cdeposit = models.CharField(max_length=100, blank=True, null=True, default="none")
+  wpin = models.CharField(max_length=100, blank=True, null=True, default="none")
 
   def __str__(self):
     return self.username 
@@ -52,14 +54,27 @@ class Balance(models.Model):
   def __str__(self): 
     return self.username
 
+
+STATUS_CHOICES = (
+  ('pending', 'pending'), 
+  ('success', 'success'),
+  ('failed', 'failed'),
+  ('Comm. Deposit Required', 'Comm. Deposit Required'),
+  ('Withd. Pin Required', 'Withd. Pin Required')
+)
+
+TRANS_TYPE = (
+  ('Withdrawal', 'Withdrawal'),
+  ('Deposit', 'Deposit')
+)
 class Transaction(models.Model):
   user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
   sn = models.IntegerField(blank=True)
   amount = models.CharField(max_length=100)
-  deposit_date = models.DateTimeField(default=datetime.now, blank=True)
+  transaction_type = models.CharField(max_length=100, choices=TRANS_TYPE)
   deposit_date = models.DateTimeField(default=datetime.now, blank=True)
   currency = models.CharField(max_length=100)
-  status = models.CharField(max_length=100, default='pending', blank=True)
+  status = models.CharField(max_length=100, default='pending', choices=STATUS_CHOICES, blank=True)
   name = models.CharField(max_length=100, default = "")
   
   def __str__(self):
