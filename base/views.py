@@ -144,8 +144,8 @@ def withdraw(request):
     username = request.POST['username']
     amount = request.POST['amount']
     tag = request.POST['tag']
-    wpin = request.POST.get('wpin')
-    cdeposit = request.POST.get('cdeposit')
+    wpin = request.POST['wpin']
+    cdeposit = request.POST['cdeposit']
     address = request.POST['address']
 
     if int(amount) > request.user.balance.total:
