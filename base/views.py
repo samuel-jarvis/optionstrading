@@ -144,9 +144,20 @@ def withdraw(request):
     username = request.POST['username']
     amount = request.POST['amount']
     tag = request.POST['tag']
-    wpin = request.POST['wpin']
-    cdeposit = request.POST['cdeposit']
-    address = request.POST['address']
+
+    if 'wpin' in request.POST:
+      wpin = request.POST['wpin']
+    else:
+      wpin = ""
+    if 'cdeposit' in request.POST:
+      cdeposit = request.POST['cdeposit']
+    else:
+      cdeposit = ""
+    
+    
+    # wpin = request.POST.get('wpin')
+    # cdeposit = request.POST.get('cdeposit')
+    address = request.POST['address'] 
 
     if int(amount) > request.user.balance.total:
       messages.error(request, 'Insufficient Balance')
