@@ -9,7 +9,7 @@ from django.core.mail import EmailMessage, send_mail
 from django.template.loader import render_to_string
 
 
-from .models import Contact, Withdrawals, Transaction, Balance
+from .models import Contact, Withdrawals, Transaction, Balance, Address
 user = get_user_model()
 
 # Create your views here.
@@ -120,8 +120,15 @@ def tradebonuses(request):
 def deposit(request):
   return render(request, 'dash/deposit.html')
 
+
 def funding(request):
-  return render(request, 'dash/payment.html')
+  wallet = Address.objects.last()
+  
+  context = {
+  'wallet': wallet
+  }
+  return render(request, 'dash/payment.html', context)
+
 
 @login_required(login_url='signin')
 def profile(request):
