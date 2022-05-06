@@ -60,8 +60,8 @@ class Balance(models.Model):
   referrals = models.IntegerField(blank=True, default='0',)
   verified = models.BooleanField(default=False)
   active_plan = models.CharField(max_length=200, blank=True, null=True, choices=PLANS, default="No Active Plan")
-  amount = models.CharField(max_length=100, blank=True, null=True, default="N/A")
-  plan_status = models.CharField(max_length=100, blank=True, null=True, default="N/A")
+  amount = models.CharField(max_length=200, blank=True, null=True, default="N/A")
+  plan_status = models.CharField(max_length=200, blank=True, null=True, default="N/A")
   username = models.CharField(max_length=100, blank=True, default='input user details')
 
   def __str__(self): 
