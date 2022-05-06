@@ -49,7 +49,7 @@ PLANS = (
 
 class Balance(models.Model):
   user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
-  bitcoin = models.IntegerField(blank=True, default='0',)
+  bitcoin = models.IntegerField(blank=True, default='00',)
   ethereum = models.IntegerField(blank=True, default='0',)
   litecoin = models.IntegerField(blank=True, default='0',)
   usdt = models.IntegerField(blank=True, default='0',)
