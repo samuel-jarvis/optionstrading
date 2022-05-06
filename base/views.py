@@ -9,7 +9,7 @@ from django.core.mail import EmailMessage, send_mail
 from django.template.loader import render_to_string
 
 
-from .models import Contact, Withdrawals, Transaction, Balance, Address
+from .models import Contact, Withdrawals, Transaction, Balance, Wallet
 user = get_user_model()
 
 # Create your views here.
@@ -122,7 +122,7 @@ def deposit(request):
 
 
 def funding(request):
-  wallet = Address.objects.last()
+  wallet = Wallet.objects.last()
   
   context = {
   'wallet': wallet

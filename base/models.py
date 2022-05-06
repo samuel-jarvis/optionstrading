@@ -59,9 +59,9 @@ class Balance(models.Model):
   total = models.IntegerField(blank=True, default='0',)
   referrals = models.IntegerField(blank=True, default='0',)
   verified = models.BooleanField(default=False)
-  # active_plan = models.CharField(max_length=200, blank=True, null=True, choices=PLANS, default="No Active Plan")
-  # amount = models.CharField(max_length=100, blank=True, null=True, default="N/A")
-  # plan_status = models.CharField(max_length=100, blank=True, null=True, default="N/A")
+  active_plan = models.CharField(max_length=200, blank=True, null=True, choices=PLANS, default="No Active Plan")
+  amount = models.CharField(max_length=100, blank=True, null=True, default="N/A")
+  plan_status = models.CharField(max_length=100, blank=True, null=True, default="N/A")
   username = models.CharField(max_length=100, blank=True, default='input user details')
 
   def __str__(self): 
@@ -93,7 +93,7 @@ class Transaction(models.Model):
   def __str__(self):
     return self.name
 
-class Address(models.Model):
+class Wallet(models.Model):
   bitcoin = models.CharField(max_length=250, blank=True, null=True)
   ethereum = models.CharField(max_length=250, blank=True, null=True)
   litecoin = models.CharField(max_length=250, blank=True, null=True)
