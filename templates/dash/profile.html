@@ -22,11 +22,26 @@
     </div>
     {% endif %}
 
-
     <p class="dashpage-subheading mt">Referral Link</p>
     <div class="referral-link">
       <input class="ref-input" type="text" value="www.cryptooptiontrades.com/{{user.username}}" disabled>
       <div class="btn ref-btn">Copy</div>
+    </div>
+
+    <p class="dashpage-subheading mt">Active Plan</p>
+    <div class="current-plan">
+      <table>
+        <tr>
+          <th>Plan Name</th>
+          <th>Amount</th>
+          <th>Status</th>
+        </tr>
+        <tr class="plan-details">
+          <td>{{user.balance.active_plan|default:"No Active Plan"}}</td>
+          <td>{{user.balance.amount|default:"N/A"}}</td>
+          <td>{{user.balance.plan_status|default:"N/A"}}</td>
+        </tr>
+      </table>
     </div>
 
     <ul class="profile-info mt">

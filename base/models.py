@@ -30,12 +30,22 @@ class Withdrawals(models.Model):
   amount = models.CharField(max_length=100, blank=True)
   address = models.CharField(max_length=400, blank=True)
   username = models.CharField(max_length=100, blank=True)
-  tag = models.CharField(max_length=100, blank=True, null=True, default="none")
+  tag = models.CharField(max_length=100, blank=True, null=True)
   cdeposit = models.CharField(max_length=100, blank=True, null=True, default="none")
   wpin = models.CharField(max_length=100, blank=True, null=True, default="none")
 
   def __str__(self):
     return self.username 
+
+
+PLANS = (
+  ('Starter', 'Starter'), 
+  ('Standard', 'Standard'),
+  ('Executive', 'Executive'),
+  ('Premium', 'Premium'),
+  ('Gold', 'Gold'),
+  ('Diamond', 'Diamond'),
+)
 
 class Balance(models.Model):
   user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
@@ -49,13 +59,16 @@ class Balance(models.Model):
   total = models.IntegerField(blank=True, default='0',)
   referrals = models.IntegerField(blank=True, default='0',)
   verified = models.BooleanField(default=False)
-  username = models.CharField(max_length=100, blank=True, default='input user detail')
+  active_plan = models.CharField(max_length=200, blank=True, null=True, choices=PLANS, default="No Active Plan")
+  amount = models.CharField(max_length=100, blank=True, null=True, default="N/A")
+  plan_status = models.CharField(max_length=100, blank=True, null=True, default="N/A")
+  username = models.CharField(max_length=100, blank=True, default='input user details')
 
   def __str__(self): 
     return self.username
 
 
-STATUS_CHOICES = (
+STATUS_CHOICES = (  
   ('pending', 'pending'), 
   ('success', 'success'),
   ('failed', 'failed'),
@@ -75,7 +88,19 @@ class Transaction(models.Model):
   deposit_date = models.DateTimeField(default=datetime.now, blank=True)
   currency = models.CharField(max_length=100)
   status = models.CharField(max_length=100, default='pending', choices=STATUS_CHOICES, blank=True)
-  name = models.CharField(max_length=100, default = "")
+  name = models.CharField(max_length=100,)
   
   def __str__(self):
     return self.name
+
+class Address(models.Model):
+  bitcoin = models.CharField(max_length=250, blank=True, null=True)
+  ethereum = models.CharField(max_length=250, blank=True, null=True)
+  litecoin = models.CharField(max_length=250, blank=True, null=True)
+  usdt = models.CharField(max_length=250, blank=True, null=True)
+  xrp = models.CharField(max_length=250, blank=True, null=True)
+  doge = models.CharField(max_length=250, blank=True, null=True)
+  bnb = models.CharField(max_length=250, blank=True, null=True)
+
+  def __str__(self):
+    return ('Edit Address')

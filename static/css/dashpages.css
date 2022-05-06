@@ -26,7 +26,8 @@ tr {
 }
 
 .dashpage-subheading {
-  font-size: 2rem;
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
 }
 
 .btn {
@@ -223,4 +224,22 @@ tr {
 
 .process-info {
   font-size: 1.8rem;
+}
+
+table {
+  width: 100%;
+  font-size: 1.8rem;
+}
+
+th{
+  /* width: 100%; */
+  text-align: left;
+}
+
+.plan-details {
+  color: #008000;
+}
+
+.plan-details td {
+  text-align: left;
 }

@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Contact, CustomUser, Balance, Transaction, Withdrawals
+from .models import Contact, CustomUser, Balance, Transaction, Withdrawals, Address
 # from .forms import CustomUserCreationForm
 from django.contrib.auth.admin import UserAdmin
 # Register your models here.
@@ -7,7 +7,6 @@ from django.contrib.auth.admin import UserAdmin
 class CustomUserAdmin(UserAdmin):
   model = CustomUser
   # add_form = CustomUserCreationForm
-
 admin.site.register(CustomUser, CustomUserAdmin)
 
 class ContactAdmin(admin.ModelAdmin):
@@ -28,3 +27,5 @@ class WithdrawalsAdmin(admin.ModelAdmin):
   list_display = ('username', 'amount')
 
 admin.site.register(Withdrawals, WithdrawalsAdmin)
+
+admin.site.register(Address)
