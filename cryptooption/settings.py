@@ -1,3 +1,4 @@
+import django_heroku
 from pathlib import Path
 from django.contrib.messages import constants as messages
 import dj_database_url
@@ -78,12 +79,12 @@ DATABASES = {
     }
 }
 
-# DATABASES = {
-#      'default': dj_database_url.config(
-#          default=config('DATABASE_URL')
-        
-#     )
-# }
+DATABASES = {
+    'default': dj_database_url.config(
+        default=config('DATABASE_URL')
+
+    )
+}
 
 # Adding Abstract User
 
@@ -95,7 +96,7 @@ MESSAGE_TAGS = {
     messages.SUCCESS: 'alert-success',
     messages.WARNING: 'alert-warning',
     messages.ERROR: 'alert-danger',
- }
+}
 
 # Password validation
 # https://docs.djangoproject.com/en/3.2/ref/settings/#auth-password-validators
@@ -152,8 +153,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 # SECURE_SSL_REDIRECT = True
 
-LOGIN_URL='base.views.signin'
-LOGIN_REDIRECT_URL='base.views.signin'
+LOGIN_URL = 'base.views.signin'
+LOGIN_REDIRECT_URL = 'base.views.signin'
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'mail.privateemail.com'
@@ -164,5 +165,4 @@ EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD')
 EMAIL_PORT = 465
 
 
-import django_heroku
 django_heroku.settings(locals())

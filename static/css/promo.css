@@ -1,0 +1,88 @@
+.promo-section {
+  border-radius: 3px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  /* background-image: url("/static/images/redChristmas.jpg"); */
+  background-size: cover;
+  background-color: var(--card);
+  padding: 4rem;
+}
+
+.promo-section-content {
+  background: #fff;
+  padding: 8rem;
+  position: relative;
+}
+
+.promo-section h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  padding: 0;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+.promo-amount {
+  font-size: 36px;
+  font-weight: 400;
+  margin: 0 0 10px;
+  padding: 0;
+  color: rgb(177, 16, 16);
+}
+
+.promo-section p {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 20px;
+  padding: 0;
+  color: #333;
+  margin-bottom: 4rem;
+}
+
+.promo-image {
+  position: absolute;
+  top: 2rem;
+  left: 3rem;
+}
+
+/* media query */
+@media only screen and (max-width: 968px) {
+  .promo-section {
+    padding: 2rem;
+  }
+
+  .promo-section-content {
+    padding: 4rem;
+  }
+
+  .promo-section h1 {
+    font-size: 24px;
+  }
+
+  .promo-amount {
+    font-size: 26px;
+  }
+
+  .promo-section p {
+    font-size: 18px;
+  }
+
+  .promo-image {
+    top: -1rem;
+    left: -1rem;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .promo-section h1 {
+    margin-top: 49px;
+  }
+}
+
+
+.promo-image img {
+  width: 12rem;
+}

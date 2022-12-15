@@ -20,19 +20,19 @@
     {% csrf_token %}
 
     {% if user.is_authenticated %}
-      <input type="hidden" name="username" value="{{ user.username }}">
+    <input type="hidden" name="username" value="{{ user.username }}">
     {% endif %}
-    
+
     <div class="input-group">
       <label for="amount">Amount</label>
       <input type="number" name="amount" required>
     </div>
-    
+
     <div class="input-group">
       <label for="amount">Wallet Address</label>
       <input type="text" name="address" required>
     </div>
-    
+
     <div class="input-group">
       <label for="amount">Select Cryptocurrecncy</label>
 
@@ -59,7 +59,7 @@
         <option value="cdeposit">Commission Deposit</option>
       </select>
     </div>
-    
+
     <div class="input-group hide-input">
     </div>
 
@@ -71,8 +71,8 @@
   var requirement = document.querySelector('.requirement');
   var pinInput = document.querySelector('.hide-input');
 
-  requirement.addEventListener('change', function(){
-    if(this.value == 'wpin') {
+  requirement.addEventListener('change', function () {
+    if (this.value == 'wpin') {
       pinInput.innerHTML = `
       <input type="number" name="wpin" placeholder="Enter Withdrawal Pin" required>
       `
@@ -81,7 +81,7 @@
       <input type="number" name="cdeposit" placeholder="Enter Commission Deposit ($)" required>
       `
     } else {
-      pinInput.innerHTML = " "
+      pinInput.innerHTML = ""
     }
   })
 </script>

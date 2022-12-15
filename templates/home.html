@@ -3,6 +3,9 @@
 {% block content %}
 {% load static %}
 
+<link rel="stylesheet" href="{% static 'css/promo.css' %}">
+
+
 <div class="hero">
   <div class="swiper mySwiper2">
 
@@ -20,14 +23,31 @@
 
       <div class="swiper-slide slide-2">
         <div class="swiper-inside">
-          <h1>Increase your portfolio</h1>
+          <h1 style="margin-bottom: 2rem;">Increase your portfolio</h1>
           <p>Grow Digital Assets just got Easier and Better</p>
           <div class="slider-btn-grp">
             <a href="{% url 'signin' %}">Login</a>
-            <a href="{% url 'signup' %}" class="btn-hero-cta">Sign up -></a>
+            <a href="{% url 'signup' %}" class="btn-hero-cta">Sign up</a>
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- end of year promotion section for new users -->
+<div class="promo-section">
+  <div class="promo-section-content">
+    <div class="promo-image">
+      <img
+        src="https://i.ibb.co/2PHZ3y6/seasonal-offer-label-price-tag-seasonal-offer-label-price-tag-white-background-vector-illustration-1.png"
+        alt="seasonal-offer-label-price-tag-seasonal-offer-label-price-tag-white-background-vector-illustration-1"
+        border="0">
+    </div>
+    <h1>Gets <span class=" promo-amount">50%</span> on your first deposit</h1>
+    <p>For a limited time new investors can get up to 40% deposit bonus on their first two deposits.</p>
+    <div class="cta-btn" style="color: black;">
+      Create Account
     </div>
   </div>
 </div>
@@ -37,28 +57,28 @@
     <div class="section_heading">
       How It Works
     </div>
-    <hr class="section-hr center" style="background-color: white;"> 
+    <hr class="section-hr center" style="background-color: white;">
     <p class="section_details">Get Instant Results by following these 3 simple stairs</p>
   </div>
 
   <div class="steps">
     <div class="steps-card">
       <h4 class="step-heading">Sign Up</h4>
-      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon1.png" alt="service_icon1"/>
+      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon1.png" alt="service_icon1" />
       <h4 class="step-details">Seamless</h4>
       <p>Sign up via our registration link. Provide valid details in the form fields and hit the submit button.</p>
     </div>
-              
+
     <div class="steps-card">
       <h4 class="step-heading">Fund Account</h4>
-      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon2.png" alt="service_icon1"/>
+      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon2.png" alt="service_icon1" />
       <h4 class="step-details">Automatic</h4>
-      <p>After verification of your details, add funds to your account. This  makes you ready to invest.</p>
+      <p>After verification of your details, add funds to your account. This makes you ready to invest.</p>
     </div>
-              
+
     <div class="steps-card">
       <h4 class="step-heading">Start Earning</h4>
-      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon3.png" alt="service_icon1"/>
+      <img src="https://tradingsolutionscompany.com/asset/assets/images/service_icon3.png" alt="service_icon1" />
       <h4 class="step-details">Quick and easy</h4>
       <p>Invest in any suitable plan on our platform and your money starts growing. Earn more via referrals.</p>
     </div>
@@ -77,7 +97,7 @@
     <div class="section_heading">
       Choose Your Copy Plan
     </div>
-    <hr class="section-hr purple" style="background-color: #ED3962; border-color: #ED3962;"> 
+    <hr class="section-hr purple" style="background-color: #ED3962; border-color: #ED3962;">
   </div>
 
   <div class="plans-group">
@@ -94,12 +114,12 @@
         </div>
         <ul class="plan-details-list">
           <li>95% ROI</li>
-            <li>Bitcoin Accepted</li>
-            <li>12Hash 1MHZ 48h</li>
-            <li>1 Trade Per Day</li>
-            <li>Dedicated Account Manager 24 / 7</li>
-            <li>Full Access All to Features</li>
-            <li>24/7 Support</li>
+          <li>Bitcoin Accepted</li>
+          <li>12Hash 1MHZ 48h</li>
+          <li>1 Trade Per Day</li>
+          <li>Dedicated Account Manager 24 / 7</li>
+          <li>Full Access All to Features</li>
+          <li>24/7 Support</li>
         </ul>
         <a class="cta-btn" href="{% url 'signup' %}">START TRADING</a>
       </div>
@@ -148,7 +168,7 @@
         <a class="cta-btn" href="{% url 'signup' %}">START TRADING</a>
       </div>
     </div>
-    
+
     <div class="plan-group-row">
       <div class="investment-plan">
         <div class="plan-head">
@@ -156,7 +176,7 @@
             Premium
           </div>
           <div class="plan-amount-days">
-            <p class="plan-amt">$15000  - $20000</p>
+            <p class="plan-amt">$15000 - $20000</p>
             <!-- <p class="plan-days">14 Days</p> -->
           </div>
         </div>
@@ -184,12 +204,12 @@
         </div>
         <ul class="plan-details-list">
           <li>220% ROI</li>
-            <li>Bitcoin Accepted</li>
-            <li>15Hash 1MHZ 48h</li>
-            <li>3 Trade Robot</li>
-            <li>Dedicated Account Manager 24 / 7</li>
-            <li>Full Access All to Features</li>
-            <li>24/7 Support</li>
+          <li>Bitcoin Accepted</li>
+          <li>15Hash 1MHZ 48h</li>
+          <li>3 Trade Robot</li>
+          <li>Dedicated Account Manager 24 / 7</li>
+          <li>Full Access All to Features</li>
+          <li>24/7 Support</li>
         </ul>
         <a class="cta-btn" href="{% url 'signup' %}">START TRADING</a>
       </div>
@@ -222,7 +242,9 @@
 
 <div class="referral padding-x padding-y">
   <div class="referral-img">
-    <img src="https://images.unsplash.com/photo-1577415124269-fc1140a69e91?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=764&q=80" alt="">
+    <img
+      src="https://images.unsplash.com/photo-1577415124269-fc1140a69e91?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=764&q=80"
+      alt="">
   </div>
 
   <div class="referral-text">
@@ -232,7 +254,10 @@
     </div>
 
     <p class="referral-details">
-      We operate a two (2) generational referral system. Investors can earn in our referral system by sharing/advertising their links on social media. We reward investors when others sign up with their referral link and invest. We reward up to two (2) generations of referrals.
+      We operate a two (2) generational referral system. Investors can earn in our referral system by
+      sharing/advertising their links on social media. We reward investors when others sign up with their referral
+      link
+      and invest. We reward up to two (2) generations of referrals.
     </p>
 
     <ul class="referral-list">
@@ -240,7 +265,7 @@
       <li>3% second generation</li>
       <li>Credited automatically</li>
     </ul>
-    
+
     <a href="{% url 'signup' %}" class="cta-btn">SIGN UP</a>
   </div>
 </div>
@@ -251,7 +276,7 @@
     <div class="section_heading">
       Our Features
     </div>
-    <hr class="section-hr center" style="background-color: white;"> 
+    <hr class="section-hr center" style="background-color: white;">
     <p class="section_details">Great features for investors to join us. We operate a unique system.</p>
   </div>
 
@@ -262,7 +287,9 @@
       <div class="f-card-icon">
         <i class="fa-regular fa-money-bill-1"></i>
       </div>
-      <p class="f-card-details">Your investment begins to grow immediately you have invested. Profits begin to accrue to your investment as the clock ticks.</p>
+      <p class="f-card-details">Your investment begins to grow immediately you have invested. Profits begin to accrue
+        to
+        your investment as the clock ticks.</p>
     </div>
 
     <div class="feature-card">
@@ -270,7 +297,8 @@
       <div class="f-card-icon">
         <i class="fa-solid fa-bitcoin-sign"></i>
       </div>
-      <p class="f-card-details">After verification of your details, add funds to your account. This  makes you ready to invest.</p>
+      <p class="f-card-details">After verification of your details, add funds to your account. This makes you ready to
+        invest.</p>
     </div>
 
     <div class="feature-card">
@@ -278,10 +306,12 @@
       <div class="f-card-icon">
         <i class="fa fa-exchange"></i>
       </div>
-      <p class="f-card-details">Invest in any suitable plan on our platform and your money starts growing. Earn more via referrals.</p>
+      <p class="f-card-details">Invest in any suitable plan on our platform and your money starts growing. Earn more
+        via
+        referrals.</p>
     </div>
-    
-    </div>
+
+  </div>
   </div>
 </section>
 
@@ -316,7 +346,7 @@
     <div class="section_heading">
       What Our Clients Says
     </div>
-    <hr class="section-hr purple" style="background-color: #ED3962; border-color: #ED3962;"> 
+    <hr class="section-hr purple" style="background-color: #ED3962; border-color: #ED3962;">
   </div>
 
   <div class="swiper testimonials">
@@ -326,13 +356,16 @@
       <div class="swiper-slide swiper-slide2">
         <div class="swipe-content test-con">
           <div class="test-image">
-            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=387&q=80" alt="">
+            <img
+              src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=387&q=80"
+              alt="">
           </div>
           <div class="test-content">
             <div class="test-name">Annabelle Hernandez</div>
             <p class="test-country">United States</p>
             <p class="test-details">
-              I joined the Crypto Option Trades Company in late October 2018. ar I have been Copy Trading with my account and have withdrawn over $250,000 from my continous investments”.
+              I joined the Crypto Option Trades Company in late October 2018. ar I have been Copy Trading with my
+              account and have withdrawn over $250,000 from my continous investments”.
             </p>
           </div>
         </div>
@@ -341,13 +374,17 @@
       <div class="swiper-slide swiper-slide2">
         <div class="swipe-content test-con">
           <div class="test-image">
-            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=387&q=80" alt="">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=387&q=80"
+              alt="">
           </div>
           <div class="test-content">
             <div class="test-name">Lawson Jenkins</div>
             <p class="test-country">Norway</p>
             <p class="test-details">
-              I have been trading on and off for years trying this system and that new holy grail best in the universe where you don’t need any experience and your going to be a millionaire overnight, which never happened and was steadily losing money. I managed to find this platform and of course started earning unbelievably. 
+              I have been trading on and off for years trying this system and that new holy grail best in the universe
+              where you don’t need any experience and your going to be a millionaire overnight, which never happened and
+              was steadily losing money. I managed to find this platform and of course started earning unbelievably.
             </p>
           </div>
         </div>
@@ -356,25 +393,30 @@
       <div class="swiper-slide swiper-slide2">
         <div class="swipe-content test-con">
           <div class="test-image">
-            <img src="https://images.unsplash.com/photo-1573497491765-dccce02b29df?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=387&q=80" alt="">
+            <img
+              src="https://images.unsplash.com/photo-1573497491765-dccce02b29df?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=387&q=80"
+              alt="">
           </div>
           <div class="test-content">
             <div class="test-name">Kerri Reece</div>
             <p class="test-country">United States</p>
             <p class="test-details">
-              I have been trading for 3 years, I have tried several platforms over this time and Crypto Option Trade Company is undoubtedly one of the best. I am now trading live on a small account and thanks to this great platform. I am mostly in the blue. Thoroughly recommend using this platform to trade. You wont regret investing here.
+              I have been trading for 3 years, I have tried several platforms over this time and Crypto Option Trade
+              Company is undoubtedly one of the best. I am now trading live on a small account and thanks to this great
+              platform. I am mostly in the blue. Thoroughly recommend using this platform to trade. You wont regret
+              investing here.
             </p>
           </div>
         </div>
-      </div>        
+      </div>
     </div>
     <!-- If we need pagination -->
     <div class="swiper-pagination"></div>
-  
+
     <!-- If we need navigation buttons -->
     <!-- <div class="swiper-button-prev"></div>
     <div class="swiper-button-next"></div> -->
-  
+
     <!-- If we need scrollbar -->
     <div class="swiper-scrollbar"></div>
   </div>
@@ -385,7 +427,7 @@
     <div class="section_heading">
       Our Top Investors
     </div>
-    <hr class="section-hr center" style="background-color: white;"> 
+    <hr class="section-hr center" style="background-color: white;">
     <p class="section_details">We kept track of the Top players on our platform so you learn and get Inspired.</p>
   </div>
 
@@ -396,7 +438,7 @@
       </div>
       <p class="investor-name">Victor Fuller</p>
       <ul class="investor-list">
-        <span>Top Investor<br /> Joined in 2018<br />Previous Withdrawal:<br/> $381,700.00</span>
+        <span>Top Investor<br /> Joined in 2018<br />Previous Withdrawal:<br /> $381,700.00</span>
       </ul>
     </div>
 
@@ -405,47 +447,47 @@
       </div>
       <p class="investor-name">Annabelle Hernandez</p>
       <ul class="investor-list">
-        <span>Top Investor<br /> Joined in 2018<br />Previous Withdrawal:<br/> $250,000.00</span>
+        <span>Top Investor<br /> Joined in 2018<br />Previous Withdrawal:<br /> $250,000.00</span>
       </ul>
     </div>
 
     <div class="investors-card">
       <div class="investor-image inv-img-3">
-        
+
       </div>
       <p class="investor-name">Ivy Webster</p>
       <ul class="investor-list">
-        <span>Top Investor<br /> Joined in 2019<br />Previous Withdrawal:<br/> $119,000.00</span>
+        <span>Top Investor<br /> Joined in 2019<br />Previous Withdrawal:<br /> $119,000.00</span>
       </ul>
     </div>
 
     <div class="investors-card">
       <div class="investor-image inv-img-4">
-        
+
       </div>
       <p class="investor-name">Trevor Edwards</p>
       <ul class="investor-list">
-        <span>Top Investor<br /> Joined in 2022<br />Previous Withdrawal:<br/> $36,500.00</span>
+        <span>Top Investor<br /> Joined in 2022<br />Previous Withdrawal:<br /> $36,500.00</span>
       </ul>
     </div>
 
     <div class="investors-card">
       <div class="investor-image inv-img-5">
-        
+
       </div>
       <p class="investor-name">Charity Mills</p>
       <ul class="investor-list">
-        <span>Top Investor<br /> Joined in 2020<br />Previous Withdrawal:<br/> $120,000.00</span>
+        <span>Top Investor<br /> Joined in 2020<br />Previous Withdrawal:<br /> $120,000.00</span>
       </ul>
     </div>
 
     <div class="investors-card">
       <div class="investor-image inv-img-6">
-        
+
       </div>
       <p class="investor-name">Nathan Carson</p>
       <ul class="investor-list">
-        <span>Top Investor<br /> Joined in 2022<br />Previous Withdrawal:<br/> $60,480.00</span>
+        <span>Top Investor<br /> Joined in 2022<br />Previous Withdrawal:<br /> $60,480.00</span>
       </ul>
     </div>
   </div>
@@ -456,34 +498,35 @@
     <div class="section_heading">
       Live Trading Charts
     </div>
-    <hr class="section-hr center" style="background-color: white;"> 
+    <hr class="section-hr center" style="background-color: white;">
   </div>
 
   <div class="trading-view_widget">
     <!-- TradingView Widget BEGIN -->
     <div class="tradingview-widget-container">
       <div id="tradingview_9e87d"></div>
-      <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-AAPL/" rel="noopener" target="_blank"><span class="blue-text">AAPL Chart</span></a> by TradingView</div>
+      <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-AAPL/"
+          rel="noopener" target="_blank"><span class="blue-text">AAPL Chart</span></a> by TradingView</div>
       <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
       <script type="text/javascript">
-      new TradingView.widget(
-      {
-      "autosize": true,
-      "symbol": "NASDAQ:AAPL",
-      "interval": "D",
-      "timezone": "Etc/UTC",
-      "theme": "dark",
-      "style": "1",
-      "locale": "en",
-      "toolbar_bg": "#f1f3f6",
-      "enable_publishing": false,
-      "allow_symbol_change": true,
-      "container_id": "tradingview_9e87d"
-    }
-      );
+        new TradingView.widget(
+          {
+            "autosize": true,
+            "symbol": "NASDAQ:AAPL",
+            "interval": "D",
+            "timezone": "Etc/UTC",
+            "theme": "dark",
+            "style": "1",
+            "locale": "en",
+            "toolbar_bg": "#f1f3f6",
+            "enable_publishing": false,
+            "allow_symbol_change": true,
+            "container_id": "tradingview_9e87d"
+          }
+        );
       </script>
     </div>
-  <!-- TradingView Widget END -->
+    <!-- TradingView Widget END -->
   </div>
 
 </section>
@@ -497,7 +540,7 @@
     <div class="section_heading">
       Make an Enquiry
     </div>
-    <hr class="section-hr center" style="background-color: white;"> 
+    <hr class="section-hr center" style="background-color: white;">
   </div>
 
   <div class="contact-group">
@@ -545,7 +588,7 @@
     <div class="contact-form">
       <form action="{% url 'support' %}" method="post">
         {% csrf_token %}
-        
+
         <input type="text" name="name" class="contact-input" placeholder="Enter Name" required>
         <input type="text" name="email" class="contact-input" placeholder="Enter Email" required>
         <input type="text" name="subject" class="contact-input" placeholder="Enter Subject" required>
