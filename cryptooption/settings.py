@@ -81,7 +81,8 @@ DATABASES = {
 
 DATABASES = {
     'default': dj_database_url.config(
-        default=config('DATABASE_URL')
+      default =
+        'postgresql://postgres:13D6F1ggFFEAf1ag1fF1c2G44G526DEe@viaduct.proxy.rlwy.net:17161/railway'
     )
 }
 
