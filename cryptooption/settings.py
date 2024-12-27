@@ -79,11 +79,20 @@ DATABASES = {
     }
 }
 
+<<<<<<< HEAD
 # DATABASES = {
 #     'default': dj_database_url.config(
 #         default=config('DATABASE_URL')
 #     )
 # }
+=======
+DATABASES = {
+    'default': dj_database_url.config(
+      default =
+        'postgresql://postgres:13D6F1ggFFEAf1ag1fF1c2G44G526DEe@viaduct.proxy.rlwy.net:17161/railway'
+    )
+}
+>>>>>>> bab501cffb03dfa03cd57e33e1732aa74cda688c
 
 # Adding Abstract User
 
