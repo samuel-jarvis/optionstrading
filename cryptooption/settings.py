@@ -69,30 +69,22 @@ WSGI_APPLICATION = 'cryptooption.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/3.2/ref/settings/#databases
 
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'copytrade',
-        'USER': 'postgres',
-        'PASSWORD': 'operator',
-        'HOST': 'localhost'
-    }
-}
-
-<<<<<<< HEAD
 # DATABASES = {
-#     'default': dj_database_url.config(
-#         default=config('DATABASE_URL')
-#     )
+#     'default': {
+#         'ENGINE': 'django.db.backends.postgresql',
+#         'NAME': 'copytrade',
+#         'USER': 'postgres',
+#         'PASSWORD': 'operator',
+#         'HOST': 'localhost'
+#     }
 # }
-=======
+
 DATABASES = {
     'default': dj_database_url.config(
-      default =
-        'postgresql://postgres:13D6F1ggFFEAf1ag1fF1c2G44G526DEe@viaduct.proxy.rlwy.net:17161/railway'
+        default=config('DATABASE_URL')
     )
 }
->>>>>>> bab501cffb03dfa03cd57e33e1732aa74cda688c
+
 
 # Adding Abstract User
 
