@@ -25,7 +25,9 @@
           <h1 style="margin-bottom: 2rem;">Increase your portfolio</h1>
           <p>Grow Digital Assets just got Easier and Better</p>
           <div class="slider-btn-grp">
-            <a href="{% url 'signin' %}">Login</a>
+            <a href="{% url 'signin' %}"
+              style="background-color: #ED3962; color: white; border: none; padding: 1rem 2rem; border-radius: 5px; text-decoration: none">Login</a>
+            >Login</a>
             <a href="{% url 'signup' %}" class="btn-hero-cta">Sign up</a>
           </div>
         </div>
@@ -242,6 +244,45 @@
       </div>
     </div>
 
+  </div>
+</div>
+
+<div class="how-works padding-x padding-y center">
+  <div class="section-details white">
+    <div class="section_heading">
+      Choose what's right for you
+    </div>
+    <hr class="section-hr center" style="background-color: white;">
+    <p class="section_details">
+      Invest on what you want, when you want to with our user-friendly platform.
+    </p>
+  </div>
+
+  <div class="investment-options">
+    <div class="investment-option">
+      <h2>Stocks</h2>
+      <a href="{% url 'signup' %}">SELECT</a>
+    </div>
+
+    <div class="investment-option">
+      <h2>Forex</h2>
+      <a href="{% url 'signup' %}">SELECT</a>
+    </div>
+
+    <div class="investment-option">
+      <h2>Crude</h2>
+      <a href="{% url 'signup' %}">SELECT</a>
+    </div>
+
+    <div class="investment-option">
+      <h2>Crypto</h2>
+      <a href="{% url 'signup' %}">SELECT</a>
+    </div>
+
+    <div class="investment-option">
+      <h2>Gold</h2>
+      <a href="{% url 'signup' %}">SELECT</a>
+    </div>
   </div>
 </div>
 
