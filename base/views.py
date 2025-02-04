@@ -66,7 +66,7 @@ def signup(request):
         user = get_user_model().objects.create_user(username=username, password=password, phone=phone, country=country, first_name=first_name, last_name=last_name)
         user.save()
 
-        subject = "Welcome to Crypto Option Trade"
+        subject = "Welcome to Options Trading Co."
         from_email = settings.EMAIL_HOST_USER
         to = [username]
 

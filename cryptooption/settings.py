@@ -69,21 +69,21 @@ WSGI_APPLICATION = 'cryptooption.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/3.2/ref/settings/#databases
 
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'copytrade',
-        'USER': 'postgres',
-        'PASSWORD': 'operator',
-        'HOST': 'localhost'
-    }
-}
-
 # DATABASES = {
-#     'default': dj_database_url.config(
-#         default=config('DATABASE_URL')
-#     )
+#     'default': {
+#         'ENGINE': 'django.db.backends.postgresql',
+#         'NAME': 'copytrade',
+#         'USER': 'postgres',
+#         'PASSWORD': 'operator',
+#         'HOST': 'localhost'
+#     }
 # }
+
+DATABASES = {
+    'default': dj_database_url.config(
+      default="postgresql://postgres:XOTHnlaGryHozHDmKssIhzvuSdUrLmye@monorail.proxy.rlwy.net:16079/railway"
+    )
+}
 
 
 # Adding Abstract User
@@ -159,7 +159,7 @@ LOGIN_REDIRECT_URL = 'base.views.signin'
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'mail.privateemail.com'
 EMAIL_USE_SSL = True
-EMAIL_HOST_USER = 'support@cryptooptiontrades.com'
+EMAIL_HOST_USER = 'support@optionstradingcompany.co'
 
 EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD')
 EMAIL_PORT = 465

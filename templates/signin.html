@@ -1,15 +1,16 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="{% static 'css/userform.css' %}">
-  <title>Crypto Option Trades</title>
+  <title>Options Trading Co.s</title>
 </head>
 <style>
-  .goog-te-banner-frame{
+  .goog-te-banner-frame {
     visibility: hidden !important;
   }
 
@@ -17,6 +18,7 @@
     top: 0 !important;
   }
 </style>
+
 <body>
   <div class="container">
     <div class="nav__logo">
@@ -31,7 +33,7 @@
       Sign In to Account
     </h3>
 
-    <form action="" method="POST" class="userform">
+    <form action method="POST" class="userform">
       {% csrf_token %}
       {% include '_alert.html' %}
 
@@ -45,11 +47,13 @@
 
       <div class="form-btn-group">
         <a href="{% url 'home' %}"><- Back to Home</a>
-        <p class="next-btn">Next</p>
-        <input class="reg-btn" type="submit"  value="Sign in">
+            <p class="next-btn">Next</p>
+            <input class="reg-btn" type="submit" value="Sign in">
       </div>
 
-      <a href="{% url 'signup' %}" class="center linkk">Sign Up</a>
+      <a href="{% url 'signup' %}" class="center linkk">
+        Don't have an account? Sign up
+      </a>
     </form>
   </div>
 
@@ -60,42 +64,42 @@
     const regBtn = document.querySelector('.reg-btn')
 
     console.log(pwordInput)
-    
-    nextBtn.addEventListener('click', function(){
+
+    nextBtn.addEventListener('click', function () {
       emailInput.style.display = "none"
       pwordInput.style.display = "block"
       this.style.display = "none"
       regBtn.style.display = "block"
     })
-    
+
+  </script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+    }
   </script>
 
-<script type="text/javascript">
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
-  }
-</script>
+  <script type="text/javascript"
+    src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
-<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        { pageLanguage: 'en' },
+        'google_translate_element'
+      );
 
-<script>
-function googleTranslateElementInit() {
-new google.translate.TranslateElement(
-      {pageLanguage: 'en'},
-      'google_translate_element'
-  );
+      // Native (but only works in browsers that support query selector)
+      if (typeof (document.querySelector) == 'function') {
+        document.querySelector('.goog-logo-link').setAttribute('style', 'display: none');
+        document.querySelector('.goog-te-gadget').setAttribute('style', 'font-size: 0');
+      }
 
-// Native (but only works in browsers that support query selector)
-if(typeof(document.querySelector) == 'function') {
-  document.querySelector('.goog-logo-link').setAttribute('style', 'display: none');
-  document.querySelector('.goog-te-gadget').setAttribute('style', 'font-size: 0');
-}
-
-// If you have jQuery - works cross-browser - uncomment this
-jQuery('.goog-logo-link').css('display', 'none');
-jQuery('.goog-te-gadget').css('font-size', '0');
-}
-</script>
+      // If you have jQuery - works cross-browser - uncomment this
+      jQuery('.goog-logo-link').css('display', 'none');
+      jQuery('.goog-te-gadget').css('font-size', '0');
+    }
+  </script>
 </body>
-</html>
 
+</html>
