@@ -73,7 +73,7 @@ def signup(request):
         html_message = render_to_string('email.html', {'first_name': first_name, 'last_name': last_name})
         message = EmailMessage(subject, html_message, from_email, to)
         message.content_subtype = 'html'
-        # message.send()
+        message.send()
         
         return redirect('signin')
     else:
