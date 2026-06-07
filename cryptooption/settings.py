@@ -1,4 +1,3 @@
-import django_heroku
 from pathlib import Path
 from django.contrib.messages import constants as messages
 import dj_database_url
@@ -19,12 +18,11 @@ SECRET_KEY = config('SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['*']
-
+ALLOWED_HOSTS = ['optionstradingcompany.co', 'www.optionstradingcompany.co', 'optionstrading-production.up.railway.app']
 
 # Application definition
 INSTALLED_APPS = [
-    'django.contrib.admin',
+    'django.contrib.admin',\
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
@@ -164,5 +162,8 @@ EMAIL_HOST_USER = 'support@optionstradingcompany.co'
 EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD')
 EMAIL_PORT = 465
 
-
-django_heroku.settings(locals())
+CSRF_TRUSTED_ORIGINS = [
+    "https://optionstradingcompany.co",
+    "https://www.optionstradingcompany.co",
+    "https://optionstrading-production.up.railway.app"
+]
